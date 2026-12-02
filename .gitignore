@@ -1,0 +1,11 @@
+# Публикуются только файлы сайта
+*
+!.gitignore
+!.nojekyll
+!index.html
+!cases.html
+!notion.css
+!assets/
+assets/*
+!assets/avatar.jpg
+!assets/cover-banner.jpg
